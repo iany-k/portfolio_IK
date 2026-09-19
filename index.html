@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iany Kelly — Desenvolvedora Back-end</title>
+<meta name="description" content="Portfólio de Iany Kelly Alves dos Santos, estudante de ADS em busca de estágio em desenvolvimento backend.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<header class="topbar">
+  <span class="topbar__mark">Iany K.</span>
+  <nav class="topbar__nav">
+    <a href="#sobre" data-nav>Sobre</a>
+    <a href="#stack" data-nav>Stack</a>
+    <a href="#projetos" data-nav>Projetos</a>
+    <a href="#contato" data-nav>Contato</a>
+  </nav>
+  <span class="topbar__status"><i class="dot"></i> Disponível para Estágio</span>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero__index" data-reveal>01 — abertura</div>
+    <h1 class="hero__title" data-reveal>
+      Construindo o<br>
+      <em>backend</em> das coisas.
+    </h1>
+    <p class="hero__lede" data-reveal>
+      Iany Kelly Alves dos Santos — estudante de Análise e Desenvolvimento de Sistemas na FATEC-SP,
+      montando automações, APIs e integrações enquanto aprende a estruturar sistemas de verdade.
+    </p>
+
+    <div class="hero__actions" data-reveal>
+      <a class="btn btn--fill" href="curriculo.pdf" download data-magnetic>Baixar Currículo↓</a>
+      <a class="btn btn--outline" href="#stack" data-magnetic>ver habilidades →</a>
+    </div>
+
+    <div class="hero__meta" data-reveal>
+      <div class="hero__meta-item">
+        <span class="label">formação</span>
+        <span class="value">ADS · FATEC-SP · conclusão 2028</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="label">foco</span>
+        <span class="value">desenvolvimento backend</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="label">inglês</span>
+        <span class="value">intermediário (B2)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about">
+    <div class="section-head" data-reveal>
+      <span class="section-head__index">02</span>
+      <h2 class="section-head__title">sobre</h2>
+    </div>
+    <p class="about__text" data-reveal>
+      Estou no curso de ADS, aprendendo na prática como sistemas são modelados e construídos —
+      de diagramas conceituais e modelagem de banco de dados até a lógica que roda por trás de
+      cada automação. Gosto de resolver problemas repetitivos com código: já usei isso para
+      automatizar tarefas, montar APIs e conectar aplicações a serviços externos.
+      Estou buscando meu primeiro estágio em tecnologia para colocar essa base em prática
+      dentro de um time.
+    </p>
+  </section>
+
+  <section id="stack" class="stack">
+    <div class="section-head" data-reveal>
+      <span class="section-head__index">03</span>
+      <h2 class="section-head__title">stack</h2>
+    </div>
+    <ul class="stack__list">
+      <li data-reveal><span class="stack__name">Python</span><span class="stack__note">automação, scripts, APIs</span></li>
+      <li data-reveal><span class="stack__name">SQL</span><span class="stack__note">modelagem e relacionamento de tabelas</span></li>
+      <li data-reveal><span class="stack__name">Análise de dados</span><span class="stack__note">fundamentos aplicados</span></li>
+      <li data-reveal><span class="stack__name">Machine Learning</span><span class="stack__note">fundamentos</span></li>
+      <li data-reveal><span class="stack__name">Git &amp; GitHub</span><span class="stack__note">versionamento de projetos</span></li>
+      <li data-reveal><span class="stack__name">C</span><span class="stack__note">lógica e linguagem de programação</span></li>
+    </ul>
+  </section>
+
+  <section id="projetos" class="projects">
+    <div class="section-head" data-reveal>
+      <span class="section-head__index">04</span>
+      <h2 class="section-head__title">projetos</h2>
+    </div>
+
+    <article class="project" data-reveal>
+      <div class="project__number">i.</div>
+      <div class="project__body">
+        <h3 class="project__title">Automação com PyAutoGUI</h3>
+        <p class="project__desc">
+          Script em Python para automatizar tarefas repetitivas no computador, controlando
+          mouse e teclado para executar fluxos de trabalho sem intervenção manual.
+        </p>
+        <div class="project__tags"><span>Python</span><span>PyAutoGUI</span><span>Automação</span></div>
+        <a class="project__link" href="#" target="_blank" rel="noopener">ver repositório →</a>
+      </div>
+    </article>
+
+    <article class="project" data-reveal>
+      <div class="project__number">ii.</div>
+      <div class="project__body">
+        <h3 class="project__title">API em Python para manipulação de dados</h3>
+        <p class="project__desc">
+          API construída em Python para receber, tratar e retornar dados, aplicando
+          conceitos de estruturação de endpoints e organização de código.
+        </p>
+        <div class="project__tags"><span>Python</span><span>API</span><span>Dados</span></div>
+        <a class="project__link" href="#" target="_blank" rel="noopener">ver repositório →</a>
+      </div>
+    </article>
+
+    <article class="project" data-reveal>
+      <div class="project__number">iii.</div>
+      <div class="project__body">
+        <h3 class="project__title">Chatbot com integração à API do ChatGPT</h3>
+        <p class="project__desc">
+          Chatbot que se conecta à API do ChatGPT para gerar respostas automáticas,
+          explorando integração de serviços externos via requisições HTTP.
+        </p>
+        <div class="project__tags"><span>Python</span><span>API OpenAI</span><span>Integração</span></div>
+        <a class="project__link" href="#" target="_blank" rel="noopener">ver repositório →</a>
+      </div>
+    </article>
+
+  </section>
+
+  <section id="contato" class="contact">
+    <div class="section-head" data-reveal>
+      <span class="section-head__index">05</span>
+      <h2 class="section-head__title">contato</h2>
+    </div>
+    <p class="contact__text" data-reveal>
+      Aberta a oportunidades de estágio em desenvolvimento backend.
+      Vamos conversar.
+    </p>
+    <div class="contact__links" data-reveal>
+      <a href="ianykelly86@gmail.com" data-magnetic>E-mail</a>
+      <a href="https://www.linkedin.com/in/iany-kelly-alves-dos-santos/" target="_blank" rel="noopener" data-magnetic>LinkedIn</a>
+      <a href="https://github.com/iany-k" target="_blank" rel="noopener" data-magnetic>GitHub</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Iany Kelly</span>
+  
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
