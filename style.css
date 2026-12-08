@@ -397,7 +397,7 @@ h1 {
 .langs .icon { width: 1.5rem; height: 1.5rem; color: var(--primary); flex-shrink: 0; }
 
 /* ===== CONTATO ===== */
-.contact { padding-top: 0; padding-bottom: 5rem; }
+.contact { padding-top: 5rem; padding-bottom: 5rem; }
 .contact-card {
   position: relative;
   overflow: hidden;
